@@ -5,7 +5,8 @@ Game taman bergaya pastel. Kamu adalah peri yang harus memetik **8 bunga** lalu 
 > Dibuat oleh: **Seraphim Virgine Tadja** — **101102400004** — **CE0701** — Teknik Komputer, Telkom University Surabaya
 
 ## 🎮 Main
-Buka `index.html` di browser (tanpa instalasi), atau lewat GitHub Pages: `https://virgine-bot.github.io/kebun-ajaib/`
+Buka `index.html` di browser (tanpa instalasi), atau lewat GitHub Pages: 
+**https://virgine-bot.github.io/kebun-ajaib/**
 
 | Kontrol | Fungsi |
 |---------|--------|
