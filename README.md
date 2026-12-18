@@ -4,9 +4,12 @@ Game taman bergaya pastel. Kamu adalah peri yang harus memetik **8 bunga** lalu 
 
 > Dibuat oleh: **Seraphim Virgine Tadja** — **101102400004** — **CE0701** — Teknik Komputer, Telkom University Surabaya
 
-## 🎮 Main
-Buka `index.html` di browser (tanpa instalasi), atau lewat GitHub Pages: 
-**https://virgine-bot.github.io/kebun-ajaib/**
+## 🎮 Main langsung dari link
+**👉 https://virgine-bot.github.io/kebun-ajaib/**
+
+Game bisa **dimainkan langsung di browser lewat link di atas**, tanpa instalasi apa pun. Cukup klik link, tekan **MULAI**, lalu main dengan keyboard. Tekan `G` untuk melihat Peri Pemandu bermain sendiri dan `L` untuk membuka Laboratorium AI.
+
+Atau jalankan lokal: unduh repositori ini lalu buka `index.html` di browser.
 
 | Kontrol | Fungsi |
 |---------|--------|
