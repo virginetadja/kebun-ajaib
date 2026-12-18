@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../css/style.css"></head><body>
+<div class="bungkus"><header class="atas"><div class="hud">
+<b id="h-level"></b><b id="h-skor"></b><b id="h-rekor"></b><b id="h-bunga"></b><b id="h-nyawa"></b><em id="h-senja"></em><em id="h-tenaga"></em><button id="btn-oto"></button><button id="btn-lab"></button></div></header>
+<div class="panggung"><canvas id="kanvas"></canvas><div class="lapisan" id="lapisan"></div></div><div class="kaki info" id="info"></div></div><div id="lab" class="lab sembunyi"></div>
+<script src="../js/config.js"></script><script src="../js/mesin.js"></script><script src="../js/kebun.js"></script>
+<pre id="res">belum</pre><script>
+try{ mulaiGame(); ubahOto(true); let t=0,i=0; for(;i<60*240;i++){ perbarui(1/60); t+=1/60; if(status!=='main')break; }
+ document.getElementById('res').textContent=JSON.stringify({status,level,nyawa,skor,bungaSisa:bungaList.filter(b=>!b.ambil).length,detik:+t.toFormat?0:+t.toFixed(1),info:document.getElementById('info').textContent.slice(0,90)});
+}catch(e){document.getElementById('res').textContent='ERROR '+e.stack;}
+</script></body></html>

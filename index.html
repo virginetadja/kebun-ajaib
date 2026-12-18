@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebun Ajaib — Peri Pengumpul Bunga</title>
+<meta name="description" content="Game kebun ajaib: peri memetik 8 bunga sebelum senja, dengan A*, BFS, Fuzzy, dan Genetic Algorithm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bungkus">
+  <header class="atas">
+    <h1 class="logo">🌸 Kebun Ajaib</h1>
+    <div class="hud">
+      <div class="chip"><span>Level</span><b id="h-level">1</b></div>
+      <div class="chip"><span>Skor</span><b id="h-skor">0</b></div>
+      <div class="chip"><span>Rekor</span><b id="h-rekor">0</b></div>
+      <div class="chip"><span>Bunga</span><b id="h-bunga">0/8</b></div>
+      <div class="chip"><span>Nyawa</span><b id="h-nyawa">💗💗💗</b></div>
+      <div class="chip lebar"><span>Senja</span><i class="bar senja"><em id="h-senja"></em></i></div>
+      <div class="chip lebar"><span>Tenaga</span><i class="bar tenaga"><em id="h-tenaga"></em></i></div>
+      <button class="tombol" id="btn-oto" title="Peri Pemandu (G)">🧚 Peri Pemandu</button>
+      <button class="tombol" id="btn-lab" title="Laboratorium AI (L)">🔬 Lab AI</button>
+    </div>
+  </header>
+  <div class="panggung">
+    <canvas id="kanvas"></canvas>
+    <div class="lapisan" id="lapisan"></div>
+  </div>
+  <div class="kaki">Panah / WASD = gerak · Spasi / Shift = lari · G = peri pemandu · L = Lab AI · P = jeda</div>
+  <div class="kaki info" id="info"></div>
+</div>
+<div id="lab" class="lab sembunyi"></div>
+<script src="js/config.js"></script>
+<script src="js/mesin.js"></script>
+<script src="js/kebun.js"></script>
+<script src="js/lab.js"></script>
+</body>
+</html>
