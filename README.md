@@ -52,7 +52,7 @@ Edit `js/config.js` (atau tab Konfigurasi): peta ASCII 24×16 (`#` pagar, `.` ru
 │   ├── mesin.js    # BFS, A*, fuzzy Mamdani, GA, brute force (tanpa DOM)
 │   ├── kebun.js    # game, medan berbiaya, hama, Peri Pemandu
 │   └── lab.js      # Laboratorium AI: eksperimen, grafik, editor konfigurasi
-├── tools/ results/ laporan/
+├── tools/ results/
 ```
 
 ## Sumber & bantuan AI
